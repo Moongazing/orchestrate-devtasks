@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/DevTaskOrchestrator.Agents/DevTaskOrchestrator.Agents.csproj" />
+    <Project Path="src/DevTaskOrchestrator.Api/DevTaskOrchestrator.Api.csproj" />
+    <Project Path="src/DevTaskOrchestrator.Application/DevTaskOrchestrator.Application.csproj" />
+    <Project Path="src/DevTaskOrchestrator.Domain/DevTaskOrchestrator.Domain.csproj" />
+    <Project Path="src/DevTaskOrchestrator.Infrastructure/DevTaskOrchestrator.Infrastructure.csproj" />
+  </Folder>
+</Solution>

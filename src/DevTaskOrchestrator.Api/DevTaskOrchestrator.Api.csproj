@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>ca54da7a-fd21-4c37-a4a7-c71203ad4928</UserSecretsId>
+    <DockerDefaultTargetOS>Linux</DockerDefaultTargetOS>
+    <DockerfileContext>..\..</DockerfileContext>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Carter" Version="10.0.0" />
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.0" />
+    <PackageReference Include="Microsoft.VisualStudio.Azure.Containers.Tools.Targets" Version="1.23.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DevTaskOrchestrator.Agents\DevTaskOrchestrator.Agents.csproj" />
+    <ProjectReference Include="..\DevTaskOrchestrator.Application\DevTaskOrchestrator.Application.csproj" />
+    <ProjectReference Include="..\DevTaskOrchestrator.Infrastructure\DevTaskOrchestrator.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>
